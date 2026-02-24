@@ -1,25 +1,25 @@
-#**Password Security Tool **
+# Password Security Tool 
 
-##**Overview**
+## **Overview**
 
 The purpose of the Password Security Tool is to evaluate password strength, create a SHA-256 hash, and provide encryption and decryption. 
 
 
-##**Features**
+## **Features**
 
 - Password strength evaluation
 - SHA-256 hash
 - Crypography  
 
 
-##**Technologies Used**
+## **Technologies Used**
 - Language: Python 3.11.0
 - Encryption: cryptography (Fernet)
 - Hashing: hashlib (SHA256)
 - Data Validation: re (regular expression) 
 
 
-##**Installation**
+## **Installation**
 - Download the project from GitHub 
   - git clone https://github.com/han-k-mitch/password_security.git
 - Move into the project folder
@@ -27,13 +27,13 @@ The purpose of the Password Security Tool is to evaluate password strength, crea
 - Install required dependencies
   - pip install -r requirements.txt
 
-##**Usage**
+## **Usage**
 
 - Run the program with:
   - main.py
 
 
-##**Cybersecurity Concepts**
+## **Cybersecurity Concepts**
 
 - Strong, unique passwords are the first line of defense, but are often overlooked. You can significantly reduce risk if you require employees to have strong passwords. I used guidance from DHS’s Cybersecurity and Infrastructure Security Agency (CISA) to determine strong passwords. 
 - Hashing is a mathematical operation that produces a fixed-length bit stream and protects data integrity. 
@@ -41,7 +41,7 @@ The purpose of the Password Security Tool is to evaluate password strength, crea
 - Encryption uses keys because even if the mathematical algorithm is public knowledge, that data remains secure because the key is unknown to the attacker. 
 
 
-##**Output Example**
+## **Output Example**
 
 Password Strength: Very strong!
 
@@ -56,19 +56,19 @@ Encrypted Password: b'gAAAAABpmLGxr-eI-8GuVdpCeLKDwmBSt1NBGZnz2lK6_dP8OqDUvNZ1cE
 Decrypted Password: MyPassword1234567!
 
 
-##**Future Improvements**
+## **Future Improvements**
 
 In the future, I would like to add salting, bcrypt, and logging. 
 
 
-##**Disclaimer**
+## **Disclaimer**
 
 This project is for educational purposes only.
 
-##**Author**
+## **Author**
 Hannah Karas Mitchell
 
-##**References:**
+## **References:**
 
 Boyle, R. J., & Panko, R. R. (2021). Corporate computer security (5th ed.). Pearson. 
 
